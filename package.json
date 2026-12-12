@@ -1,0 +1,28 @@
+{
+  "name": "nfs-learning-hub",
+  "version": "1.0.0",
+  "description": "Interactive learning hub portal featuring curated official open-source Microsoft curricula for Web Development, AI, Machine Learning, Data Science, and Cloud Architecture.",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');const k=process.env.FIREBASE_API_KEY||'';if(k){const c=fs.readFileSync('firebase.js','utf8').replace('ENV_FIREBASE_API_KEY',JSON.stringify(k).slice(1,-1));fs.writeFileSync('firebase.js',c);}console.log('Build Successful');\"",
+    "start": "python run_hub.py",
+    "metadata": "python generate_metadata.py"
+  },
+  "keywords": [
+    "microsoft-curriculum",
+    "learning-hub",
+    "web-development",
+    "machine-learning",
+    "artificial-intelligence",
+    "data-science",
+    "generative-ai",
+    "iot",
+    "azure-ai"
+  ],
+  "author": "NFS Programming",
+  "license": "MIT",
+  "homepage": "https://nfs-learning-hub.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nfsprogramming/NFS-Learning-Hub.git"
+  }
+}
